@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>43. Editable Profile</title>
+  <style>
+    body { font-family: Arial; background: #f0f2f5; display: flex; justify-content: center; padding: 50px; }
+    .profile { background: white; width: 380px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); overflow: hidden; }
+    .banner { height: 140px; background: linear-gradient(#667eea, #764ba2); }
+    img { width: 120px; height: 120px; border-radius: 50%; border: 5px solid white; margin: -60px auto 20px; display: block; }
+    .info { text-align: center; padding: 20px; }
+    input { width: 80%; padding: 10px; margin: 8px 0; text-align: center; border: 1px solid #ddd; border-radius: 8px; }
+    button { padding: 12px 30px; background: #27ae60; color: white; border: none; border-radius: 30px; cursor: pointer; margin-top: 15px; }
+  </style>
+</head>
+<body>
+  <div class="profile">
+    <div class="banner"></div>
+    <img src="https://picsum.photos/id/64/300/300" id="avatar">
+    <div class="info">
+      <input type="text" id="name" value="Ozodbek Xaydarov" onchange="saveProfile()">
+      <input type="text" id="job" value="Frontend Developer" onchange="saveProfile()">
+      <input type="text" id="city" value="Toshkent, O'zbekiston" onchange="saveProfile()">
+      <button onclick="saveProfile()">Saqlash</button>
+    </div>
+  </div>
+
+  <script>
+    function saveProfile() {
+      alert("Profil ma'lumotlari saqlandi! ✅");
+    }
+  </script>
+</body>
+</html>
